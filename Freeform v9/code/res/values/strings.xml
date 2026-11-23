@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Freeform Pro</string>
+    <string name="accessibility_description">Keeps floating app shortcuts in sync with the foreground app.</string>
+    <string name="channel_name">Freeform Pro service</string>
+    <string name="notif_title">Freeform Pro running</string>
+    <string name="notif_text">Floating app bubbles are active. Tap to open the launcher.</string>
+</resources>
